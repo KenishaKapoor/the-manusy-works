@@ -1,0 +1,4 @@
+# local agent scratch / config — never publish
+.openclaw/
+*.log
+.DS_Store
